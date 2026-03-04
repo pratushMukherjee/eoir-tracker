@@ -21,6 +21,9 @@ add_library(eoir_core STATIC
     src/common/matrix.cpp
     src/common/thread_pool.cpp
     src/common/logger.cpp
+    src/sensor/frame.cpp
+    src/sensor/ir_scene.cpp
+    src/sensor/sensor_model.cpp
 )
 
 target_include_directories(eoir_core PUBLIC
