@@ -30,6 +30,8 @@ add_library(eoir_core STATIC
     src/tracking/hungarian.cpp
     src/tracking/track.cpp
     src/tracking/tracker.cpp
+    src/classification/rule_classifier.cpp
+    src/classification/ml_classifier.cpp
 )
 
 target_include_directories(eoir_core PUBLIC
