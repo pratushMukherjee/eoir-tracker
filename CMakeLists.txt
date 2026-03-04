@@ -26,6 +26,10 @@ add_library(eoir_core STATIC
     src/sensor/sensor_model.cpp
     src/detection/threshold_detector.cpp
     src/detection/blob_detector.cpp
+    src/tracking/kalman_filter.cpp
+    src/tracking/hungarian.cpp
+    src/tracking/track.cpp
+    src/tracking/tracker.cpp
 )
 
 target_include_directories(eoir_core PUBLIC
