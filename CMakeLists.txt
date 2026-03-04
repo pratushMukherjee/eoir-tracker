@@ -32,6 +32,9 @@ add_library(eoir_core STATIC
     src/tracking/tracker.cpp
     src/classification/rule_classifier.cpp
     src/classification/ml_classifier.cpp
+    src/display/console_display.cpp
+    src/display/csv_logger.cpp
+    src/pipeline/pipeline.cpp
 )
 
 target_include_directories(eoir_core PUBLIC
