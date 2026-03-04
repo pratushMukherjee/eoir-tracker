@@ -24,6 +24,8 @@ add_library(eoir_core STATIC
     src/sensor/frame.cpp
     src/sensor/ir_scene.cpp
     src/sensor/sensor_model.cpp
+    src/detection/threshold_detector.cpp
+    src/detection/blob_detector.cpp
 )
 
 target_include_directories(eoir_core PUBLIC
