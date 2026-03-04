@@ -18,6 +18,9 @@ include(StaticAnalysis)
 # Main library (all modules as a static library for easy testing)
 add_library(eoir_core STATIC
     src/common/types.cpp
+    src/common/matrix.cpp
+    src/common/thread_pool.cpp
+    src/common/logger.cpp
 )
 
 target_include_directories(eoir_core PUBLIC

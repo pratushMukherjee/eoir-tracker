@@ -16,4 +16,6 @@ function(add_eoir_test TEST_NAME)
     add_test(NAME ${TEST_NAME} COMMAND ${TEST_NAME})
 endfunction()
 
-# Tests will be added as modules are implemented
+add_eoir_test(test_matrix)
+add_eoir_test(test_ring_buffer)
+add_eoir_test(test_thread_pool)
