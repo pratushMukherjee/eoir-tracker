@@ -2,7 +2,7 @@
 
 #include "eoir/common/types.hpp"
 
-int main(int argc, char* argv[]) {
+int main([[maybe_unused]] int argc, [[maybe_unused]] char* argv[]) {
     std::cout << "=== EO/IR Target Tracking System v1.0 ===" << std::endl;
     std::cout << "Simulated IR Sensor: " << eoir::kDefaultWidth << "x" << eoir::kDefaultHeight
               << std::endl;
